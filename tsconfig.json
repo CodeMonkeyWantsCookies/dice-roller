@@ -1,0 +1,32 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // Runtime / platform
+    "target": "ES2020",
+    "lib": ["ES2020", "DOM"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    
+    // Type safety
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+
+    // Build behavior (Vite handles emit)
+    "noEmit": true,
+    "sourceMap": true,
+
+    // Style / imports
+    "verbatimModuleSyntax": true,
+    // Remove if your TS version complains:
+    // "noUncheckedSideEffectImports": true
+
+    // Let Vite/RTL types load automatically, or list explicitly:
+     "types": ["vite/client", "vitest/globals", "@testing-library/jest-dom"]
+  },
+  "include": ["src", "vite.config.*"],
+  "exclude": ["node_modules", "dist"]
+}
